@@ -1,42 +1,27 @@
-# Welcome
+Welcome to the EnOceanSpy wiki!
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+## History
 
-## Wiki features
+This is an EnOcean protocol spy tool for diagnostic purposes. It has been 
+adpoted from the original version to be used on OpenHAB hosts on generic x86
+virutal machines.
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax. The [MarkDownDemo tutorial](https://bitbucket.org/tutorials/markdowndemo) shows how various elements are rendered. [Bitbucket documentation](https://confluence.atlassian.com/display/BITBUCKET/Use+a+wiki) has more information about how using a wiki.
+## Sources
 
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+Find the original project at
 
-Go ahead and try:
+https://github.com/hfunke/EnOceanSpy
 
-```
-$ git clone https://backendzeit@bitbucket.org/backendzeit/enoceanspy.git/wiki
-```
+and this copy at
 
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
+https://gitlab.com/backendzeit/enoceanspy
 
-## Syntax highlighting
+or
 
+https://bitbucket.org/backendzeit/enoceanspy
 
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
+## Historical Raspberry Pi Setup Image
 
-[Pygments]: http://pygments.org/
+Here is a sample image demonstrating a usual buildup: Raspberry Pi, a power source (here a WakaWaka) and an USB300 stick. The stick enables the RasPi to read EnOcean telegrams.
 
-
-Here's an example of some Python code:
-
-```
-#!python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
-
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
-
-
-Have fun!
+![RasPi with WakaWaka and USB300](http://blog.protocolbench.org/wp-content/uploads/2013/09/RasPi_WakaWaka_USB3001.jpg)
