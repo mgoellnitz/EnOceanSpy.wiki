@@ -4,7 +4,7 @@ Welcome to the EnOceanSpy wiki!
 
 This is an EnOcean protocol spy tool for diagnostic purposes. It has been 
 adpoted from the original version to be used on OpenHAB hosts on generic x86
-virutal machines.
+virtual machines.
 
 ## Sources
 
