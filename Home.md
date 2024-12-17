@@ -14,11 +14,12 @@ https://github.com/hfunke/EnOceanSpy
 
 and this copy at
 
-https://gitlab.com/backendzeit/enoceanspy
+https://github.com/backendzeit/EnOceanSpy
 
 or
 
-https://bitbucket.org/backendzeit/enoceanspy
+https://gitlab.com/backendzeit/enoceanspy
+
 
 ## Historical Raspberry Pi Setup Image
 
